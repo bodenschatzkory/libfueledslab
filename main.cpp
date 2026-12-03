@@ -7,16 +7,6 @@ void bit_flip() {
     (void)flipped;
 }
 
-void center_digit() {
-    int n = 98765;
-    int digits = 0;
-    int temp = n;
-    while (temp > 0) { digits += 1; temp /= 10; }
-    for (int i = 1; i < digits / 2; ++i) n /= 10;
-    int center = n % 10;
-    (void)center;
-}
-
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -32,15 +22,18 @@ void xor_checksum() {
 }
 
 extern "C" int calm_harbor();
-extern "C" void gentle_thicket();
-extern "C" void brisk_grove();
+extern "C" void hidden_vale();
+extern "C" void sable_fjord();
+extern "C" void cedar_beacon();
+extern "C" void bright_marble();
 
 int main() {
     bit_flip();
-    center_digit();
     sum_pair();
     xor_checksum();
-    gentle_thicket();
-    brisk_grove();
+    hidden_vale();
+    sable_fjord();
+    cedar_beacon();
+    bright_marble();
     return calm_harbor();
 }
